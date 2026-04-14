@@ -12,7 +12,7 @@
 
 Este proyecto nace como una exploración técnica integral que abarca el diseño de interfaces emocionales (UX/UI), la arquitectura de microservicios y el despliegue multi-nube.
 
-## 🏗️ Arquitectura Técnica
+##  Arquitectura Técnica
 
 El proyecto funciona bajo una arquitectura de microservicios que separa la lógica principal de los modelos de inteligencia artificial:
 
@@ -21,8 +21,7 @@ El proyecto funciona bajo una arquitectura de microservicios que separa la lógi
 * **Backend Core (En progreso):** Servidor principal construido en **Java (Spring Boot)**. Gestionará el flujo de peticiones y la comunicación con APIs externas.
 * **Base de Datos (En progreso):** **MongoDB** para el almacenamiento permanente de las memorias como documentos NoSQL.
 * **Infraestructura:** Despliegue planificado en máquinas virtuales de **Google Cloud Platform (Compute Engine)**.
-
-## ✨ Características Principales
+##  Características Principales
 
 - [x] Interfaz de usuario interactiva (Cassette animado con CSS puro).
 - [x] Análisis de sentimientos en tiempo real mediante IA (Procesamiento de Lenguaje Natural).
@@ -31,7 +30,7 @@ El proyecto funciona bajo una arquitectura de microservicios que separa la lógi
 - [ ] Integración con API de Spotify para recomendaciones musicales automatizadas.
 - [ ] Despliegue en la nube (GCP).
 
-## 🚀 Cómo ejecutarlo localmente (Modo Desarrollo)
+##  Cómo ejecutarlo localmente (Modo Desarrollo)
 
 *Nota: Actualmente el proyecto consta del Frontend y el Microservicio de Inteligencia Artificial en Python.*
 
